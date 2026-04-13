@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobHub - Job Search Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>JobHub</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#jobs">Jobs</a></li>
+                    <li><a href="#contacts">Contacts</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Find Your Dream Job Today</h2>
+            <p>Explore thousands of job opportunities with all the information you need worldwide</p>
+        </div>
+    </section>
+
+    <!-- Job Filter Section -->
+    <section id="jobs" class="jobs-section">
+        <div class="container">
+            <h2>Job Listings</h2>
+            
+            <div class="filter-buttons">
+                <a href="#jobs" class="filter-btn active">All Jobs</a>
+                <a href="#full-time" class="filter-btn">Full Time</a>
+                <a href="#part-time" class="filter-btn">Part Time</a>
+            </div>
+
+            <!-- All Jobs -->
+            <div id="all-jobs" class="jobs-grid">
+                <div class="job-card">
+                    <h3>Senior Software Developer</h3>
+                    <p class="job-type"><span class="badge full-time">Full Time</span></p>
+                    <p><strong>Location:</strong> kampala, Uganda</p>
+                    <p><strong>Company:</strong> Tech Solutions Inc.</p>
+                    <p class="description">We are looking for an experienced software developer with 5+ years of experience in web development. Skills in React, Node.js, and AWS are required.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <h3>Marketing Specialist</h3>
+                    <p class="job-type"><span class="badge part-time">Part Time</span></p>
+                    <p><strong>Location:</strong> Jinja, Uganda</p>
+                    <p><strong>Company:</strong> Creative Marketing Co.</p>
+                    <p class="description">Join our marketing team on a part-time basis. Manage social media campaigns, content creation, and community engagement.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <h3>Data Analyst</h3>
+                    <p class="job-type"><span class="badge full-time">Full Time</span></p>
+                    <p><strong>Location:</strong> Entebbe, Uganda</p>
+                    <p><strong>Company:</strong> Analytics Pro Ltd.</p>
+                    <p class="description">Analyze complex datasets and create insights. Proficiency in SQL, Python, and Tableau required. Help drive business decisions with data-driven strategies.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <h3>Graphic Designer</h3>
+                    <p class="job-type"><span class="badge part-time">Part Time</span></p>
+                    <p><strong>Location:</strong> Remote</p>
+                    <p><strong>Company:</strong> Design Studio Digital</p>
+                    <p class="description">Create stunning visual content for web and print. Part-time opportunity perfect for freelancers. Adobe Creative Suite proficiency required.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <h3>Project Manager</h3>
+                    <p class="job-type"><span class="badge full-time">Full Time</span></p>
+                    <p><strong>Location:</strong> Kampala, Uganda</p>
+                    <p><strong>Company:</strong> Enterprise Solutions</p>
+                    <p class="description">Lead cross-functional teams to deliver projects on time. 7+ years of project management experience required. PMP certification preferred.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <h3>Customer Service Representative</h3>
+                    <p class="job-type"><span class="badge part-time">Part Time</span></p>
+                    <p><strong>Location:</strong> Mukono, Uganda</p>
+                    <p><strong>Company:</strong> Service Excellence Corp</p>
+                    <p class="description">Handle customer inquiries and provide excellent support. Flexible part-time hours available. Training provided for the right candidate.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+            </div>
+
+            <!-- Full Time Jobs -->
+            <div id="full-time" class="jobs-grid hidden">
+                <div class="job-card">
+                    <h3>Senior Software Developer</h3>
+                    <p class="job-type"><span class="badge full-time">Full Time</span></p>
+                    <p><strong>Location:</strong>Remote</p>
+                    <p><strong>Company:</strong> Tech Solutions Inc.</p>
+                    <p class="description">We are looking for an experienced software developer with 5+ years of experience in web development. Skills in React, Node.js, and AWS are required.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <h3>Data Analyst</h3>
+                    <p class="job-type"><span class="badge full-time">Full Time</span></p>
+                    <p><strong>Location:</strong>Entebbe, Uganda</p>
+                    <p><strong>Company:</strong> Analytics Pro Ltd.</p>
+                    <p class="description">Analyze complex datasets and create insights. Proficiency in SQL, Python, and Tableau required. Help drive business decisions with data-driven strategies.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <h3>Project Manager</h3>
+                    <p class="job-type"><span class="badge full-time">Full Time</span></p>
+                    <p><strong>Location:</strong> Kampala, Uganda</p>
+                    <p><strong>Company:</strong> Enterprise Solutions</p>
+                    <p class="description">Lead cross-functional teams to deliver projects on time. 7+ years of project management experience required. PMP certification preferred.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+            </div>
+
+            <!-- Part Time Jobs -->
+            <div id="part-time" class="jobs-grid hidden">
+                <div class="job-card">
+                    <h3>Marketing Specialist</h3>
+                    <p class="job-type"><span class="badge part-time">Part Time</span></p>
+                    <p><strong>Location:</strong> Remote</p>
+                    <p><strong>Company:</strong> Creative Marketing Co.</p>
+                    <p class="description">Join our marketing team on a part-time basis. Manage social media campaigns, content creation, and community engagement.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <h3>Graphic Designer</h3>
+                    <p class="job-type"><span class="badge part-time">Part Time</span></p>
+                    <p><strong>Location:</strong> Remote</p>
+                    <p><strong>Company:</strong> Design Studio Digital</p>
+                    <p class="description">Create stunning visual content for web and print. Part-time opportunity perfect for freelancers. Adobe Creative Suite proficiency required.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <h3>Customer Service Representative</h3>
+                    <p class="job-type"><span class="badge part-time">Part Time</span></p>
+                    <p><strong>Location:</strong>Entebbe, Uganda</p>
+                    <p><strong>Company:</strong> Service Excellence Corp</p>
+                    <p class="description">Handle customer inquiries and provide excellent support. Flexible part-time hours available. Training provided for the right candidate.</p>
+                    <a href="#apply" class="apply-btn">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="contacts-section">
+        <div class="container">
+            <h2>Our Contacts</h2>
+            <p class="section-subtitle">Get in touch with our team</p>
+            
+            <div class="contacts-grid">
+                <div class="contact-card">
+                    <h3>Wayesu Melchizedek</h3>
+                    <p class="title">Recruitment Manager</p>
+                    <p><strong>Email:</strong> wayesu.melchizedek@jobhub.com</p>
+                    <p><strong>Phone:</strong>+256 700 127456</p>
+                    <p><strong>Specialization:</strong> Tech & IT Roles</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Amurat Kyalimpa</h3>
+                    <p class="title">HR Specialist</p>
+                    <p><strong>Email:</strong> amurat.kyalimpa@jobhub.com</p>
+                    <p><strong>Phone:</strong>+256 752 345678</p>
+                    <p><strong>Specialization:</strong> Marketing & Sales</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Namukwaya Ramura</h3>
+                    <p class="title">Placement Officer</p>
+                    <p><strong>Email:</strong> namukwaya.ramura@jobhub.com</p>
+                    <p><strong>Phone:</strong>+256 701 234567</p>
+                    <p><strong>Specialization:</strong> Finance & Operations</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Christopher Paul</h3>
+                    <p class="title">Client Relations</p>
+                    <p><strong>Email:</strong> christopher.paul@jobhub.com</p>
+                    <p><strong>Phone:</strong>+256 700 987654</p>
+                    <p><strong>Specialization:</strong> Healthcare & Education</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About JobHub</h2>
+            <p>JobHub is a leading job search platform dedicated to connecting talented professionals with their dream jobs. With thousands of listings across various industries and employment types, we help job seekers find opportunities that match their skills and aspirations.</p>
+            <p>Whether you're looking for a full-time career opportunity or flexible part-time work, JobHub has something for everyone.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 JobHub - All Rights Reserved | <a href="#home">Home</a> | <a href="#jobs">Jobs</a> | <a href="#contacts">Contacts</a></p>
+        </div>
+    </footer>
+
+    <!-- CSS-based Filter Toggle -->
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        /* Anchor-based navigation without JavaScript */
+        #all-jobs { display: grid; }
+        #full-time:target { display: grid; }
+        #full-time:target ~ #all-jobs { display: none; }
+        #part-time:target { display: grid; }
+        #part-time:target ~ #all-jobs { display: none; }
+    </style>
+</body>
+</html>
